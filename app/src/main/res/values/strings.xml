@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RemoteShot</string>
+    <string name="mode_server">Server (Camera Phone)</string>
+    <string name="mode_client">Client (Controller)</string>
+    <string name="server_running">Server Running</string>
+    <string name="server_stopped">Server Stopped</string>
+    <string name="start_server">Start Server</string>
+    <string name="stop_server">Stop Server</string>
+    <string name="shutter">Shutter</string>
+    <string name="record">Record</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="flip_lens">Flip Lens</string>
+    <string name="flash">Flash</string>
+    <string name="zoom">Zoom</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="auto_discover">Auto Discover</string>
+    <string name="connecting">Connecting…</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="connected_to">Connected to %1$s</string>
+    <string name="notification_channel_name">RemoteShot Service</string>
+    <string name="notification_title_server">Camera Server Active</string>
+    <string name="notification_text_server">Streaming on port 8080</string>
+    <string name="permission_required">Permission Required</string>
+    <string name="permission_camera_rationale">Camera permission is required to stream video.</string>
+    <string name="permission_mic_rationale">Microphone permission is required to record video with audio.</string>
+</resources>

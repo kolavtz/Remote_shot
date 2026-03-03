@@ -1,0 +1,11 @@
+<resources>
+    <color name="rs_primary">#1A1A2E</color>
+    <color name="rs_secondary">#16213E</color>
+    <color name="rs_accent">#E94560</color>
+    <color name="rs_accent_dark">#B5293F</color>
+    <color name="rs_surface">#0F3460</color>
+    <color name="rs_on_primary">#FFFFFF</color>
+    <color name="rs_background">#0D0D1A</color>
+    <color name="rs_text_primary">#FFFFFF</color>
+    <color name="rs_text_secondary">#B0B0C8</color>
+</resources>
